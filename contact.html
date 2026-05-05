@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Dream Seed Academy</title>
+    <meta name="description" content="Contact Dream Seed Academy—phone, email, location, and a frontend-only contact form." />
+    <meta name="theme-color" content="#0b1220" />
+    <meta property="og:title" content="Contact | Dream Seed Academy" />
+    <meta property="og:description" content="Phone, email, location, and contact form." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="assets/images/hero-campus.svg" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Primary">
+          <a class="brand" href="index.html">
+            <span class="brand-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" class="icon">
+                <path d="M12 3l8 6-8 6-8-6 8-6z"></path>
+                <path d="M4 10v6c0 1 4 4 8 4s8-3 8-4v-6"></path>
+              </svg>
+            </span>
+            <span>Dream Seed Academy</span>
+          </a>
+
+          <div class="nav-links" data-nav-links>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="academics.html">Academics</a>
+            <a href="admissions.html">Admissions</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="staff.html">Staff</a>
+            <a href="contact.html">Contact</a>
+          </div>
+
+          <div class="nav-actions">
+            <button class="icon-btn hamburger" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16"></path>
+              </svg>
+            </button>
+            <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3a7 7 0 1 0 7 7"></path>
+                <path d="M12 3v2M12 19v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"></path>
+              </svg>
+            </button>
+            <a class="btn btn-primary" href="admissions.html#apply">Apply Now</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="reveal">
+              <span class="tag">Contact</span>
+              <h1>We’re here to help</h1>
+              <p>
+                Contact Dream Seed Academy for admissions, academics, and campus visits. This page includes a frontend-only form using
+                Formspree (recommended) plus a mailto option.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#form">Send a message</a>
+                <a class="btn btn-ghost" href="#location">Location</a>
+                <a class="btn btn-ghost" href="mailto:info@dreamseedacademy.edu">Email directly</a>
+              </div>
+            </div>
+            <aside class="card reveal" aria-label="Contact image">
+              <img src="assets/images/hero-campus.svg" alt="Campus (placeholder)" />
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Contact details">
+        <div class="container grid grid-3">
+          <div class="card card-pad reveal">
+            <h2 class="card-title">Phone</h2>
+            <p class="card-text"><a href="tel:+10000000000">+1 (000) 000-0000</a></p>
+            <p class="card-text"><a href="tel:+10000000001">+1 (000) 000-0001</a></p>
+          </div>
+          <div class="card card-pad reveal">
+            <h2 class="card-title">Email</h2>
+            <p class="card-text"><a href="mailto:info@dreamseedacademy.edu">info@dreamseedacademy.edu</a></p>
+            <p class="card-text"><a href="mailto:admissions@dreamseedacademy.edu">admissions@dreamseedacademy.edu</a></p>
+          </div>
+          <div class="card card-pad reveal">
+            <h2 class="card-title">Office hours</h2>
+            <p class="card-text">Mon–Fri: 8:00 AM – 4:00 PM</p>
+            <p class="card-text muted">Edit to your schedule</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="form" class="section" aria-label="Contact form">
+        <div class="container split">
+          <div class="card card-pad reveal">
+            <h2 class="section-title">Send us a message</h2>
+            <p class="section-lead">
+              Recommended: Formspree (no backend required). Replace the `action` URL below with your Formspree endpoint.
+            </p>
+
+            <form
+              class="mt-18"
+              action="https://formspree.io/f/yourFormId"
+              method="POST"
+            >
+              <div class="grid grid-2">
+                <div class="field">
+                  <label for="name">Full name</label>
+                  <input id="name" name="name" autocomplete="name" required placeholder="Your name" />
+                </div>
+                <div class="field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" autocomplete="tel" placeholder="+1 000 000 0000" />
+                </div>
+              </div>
+
+              <div class="field mt-14">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+              </div>
+
+              <div class="field mt-14">
+                <label for="topic">Topic</label>
+                <input id="topic" name="topic" placeholder="Admissions, Academics, Campus Tour..." />
+              </div>
+
+              <div class="field mt-14">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="How can we help?"></textarea>
+              </div>
+
+              <div class="mt-18" style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+                <button class="btn btn-primary" type="submit">Send message</button>
+                <a class="btn btn-ghost" href="mailto:info@dreamseedacademy.edu?subject=Dream%20Seed%20Academy%20Enquiry">Use email instead</a>
+              </div>
+              <p class="muted mt-14">
+                Privacy note: This site is static; form submissions go directly to your configured provider (e.g., Formspree).
+              </p>
+            </form>
+          </div>
+
+          <div id="location" class="map reveal" aria-label="Location">
+            <div class="inner">
+              <h3>School location</h3>
+              <p><strong>Dream Seed Academy</strong></p>
+              <p class="muted">Your Street Address, Your City, Your Country</p>
+              <p class="muted">Landmark: Add an easy-to-find note here</p>
+              <div class="mt-18" style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center;">
+                <a class="btn btn-primary" href="#" aria-disabled="true" onclick="return false;">Open in Google Maps</a>
+                <a class="btn btn-ghost" href="https://wa.me/10000000000" target="_blank" rel="noreferrer">Chat on WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand">
+              <span class="brand-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="icon">
+                  <path d="M12 3l8 6-8 6-8-6 8-6z"></path>
+                  <path d="M4 10v6c0 1 4 4 8 4s8-3 8-4v-6"></path>
+                </svg>
+              </span>
+              <span>Dream Seed Academy</span>
+            </div>
+            <p class="foot-note">Learn. Lead. Thrive.</p>
+          </div>
+          <div>
+            <h3 class="card-title">Quick Links</h3>
+            <div class="foot-links">
+              <a href="about.html">About Us</a>
+              <a href="academics.html">Academics</a>
+              <a href="admissions.html">Admissions</a>
+              <a href="gallery.html">Gallery</a>
+              <a href="staff.html">Staff</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="card-title">Contact</h3>
+            <div class="foot-links">
+              <a href="tel:+10000000000">+1 (000) 000-0000</a>
+              <a href="mailto:info@dreamseedacademy.edu">info@dreamseedacademy.edu</a>
+              <a href="#location">Your Street Address, Your City</a>
+            </div>
+          </div>
+        </div>
+        <div class="tiny">
+          <span>© <span id="year"></span> Dream Seed Academy.</span>
+          <span class="muted">Frontend-only</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
+

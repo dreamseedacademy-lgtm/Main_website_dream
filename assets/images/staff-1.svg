@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Staff placeholder 1">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0b1220" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#0b1220"/>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <g fill="#ffffff" fill-opacity="0.15" stroke="#ffffff" stroke-opacity="0.22" stroke-width="6">
+    <circle cx="600" cy="340" r="120"/>
+    <path d="M300 740c35-210 180-315 300-315s265 105 300 315" fill="none"/>
+  </g>
+  <g fill="#ffffff" opacity="0.88">
+    <text x="70" y="120" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, Arial" font-size="38" font-weight="800" letter-spacing="-0.02em">Staff Photo</text>
+    <text x="70" y="160" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, Arial" font-size="18" font-weight="650" opacity="0.72">Placeholder</text>
+  </g>
+</svg>
+

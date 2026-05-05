@@ -1,0 +1,49 @@
+# --- OS / system ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Node / tooling (optional, but common for local servers/build tools) ---
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+
+dist/
+build/
+out/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.vite/
+.vercel/
+
+# --- Environment / secrets (do not commit) ---
+.env
+.env.*
+!.env.example
+
+# --- IDE / editor ---
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+.idea/
+*.swp
+*.swo
+
+# --- Local servers / misc ---
+.http-server.json
+
